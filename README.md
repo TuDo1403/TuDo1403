@@ -18,7 +18,6 @@
 
 | Project | What it does | Lang |
 | --- | --- | --- |
-| [fundarb](https://github.com/TuDo1403/fundarb) | Funding-rate arbitrage scanner and paper trader across RISEx, Hyperliquid, Lighter and Binance | Rust |
 | [ethereum-private-note](https://github.com/TuDo1403/ethereum-private-note) | k-of-n EVM seed backup | Rust |
 | [ccip-nft-gateway](https://github.com/TuDo1403/ccip-nft-gateway) | Cross-chain NFT gateway built on Chainlink CCIP | Solidity |
 | [ronin-bridge-snapshot](https://github.com/TuDo1403/ronin-bridge-snapshot) | Snapshot tool for Ronin bridge state | Go |
@@ -29,8 +28,8 @@
 ## 📊 GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TuDo1403&show_icons=true&theme=radical&hide_border=true" alt="TuDo1403's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TuDo1403&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TuDo1403&theme=radical" alt="TuDo1403's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TuDo1403&theme=radical" alt="Top languages by repo" />
 </p>
 
 ---
