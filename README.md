@@ -11,8 +11,8 @@
 
 [![Stack](https://skillicons.dev/icons?i=solidity,rust,go,ts,python,bash,nodejs,docker,kubernetes,postgres,git,vscode)](https://skillicons.dev)
 
-**Smart contracts:** Foundry, Hardhat, OpenZeppelin, ethers.js / viem
-**Infra:** Docker, Kubernetes, Postgres, Grafana
+- **Smart contracts:** Foundry, Hardhat, OpenZeppelin, ethers.js / viem
+- **Infra:** Docker, Kubernetes, Postgres, Grafana
 
 ## 🌟 Featured projects
 
